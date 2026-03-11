@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "site": "",
+    "site": "stephane-gomseu-officiel",
     "public": "dist",
     "ignore": [
       "firebase.json",
